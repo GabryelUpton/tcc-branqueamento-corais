@@ -72,10 +72,10 @@ Python 3.11 · TensorFlow / Keras · Streamlit · scikit-learn · NumPy · Panda
 
 ## 🚀 Como executar
 
-O projeto completo (app, modelo treinado, resultados, imagens de teste e artigo) está no arquivo **`TCC_Corais_Defesa.zip`** deste repositório.
+O código do app e os scripts de instalação estão na raiz deste repositório. O **pacote completo** (app, modelo treinado de 127 MB, resultados, imagens de teste e artigo) está no arquivo **`TCC_Corais_Defesa.zip`**, disponível na página de [Releases](../../releases/latest). O modelo passa do limite de 100 MB por arquivo do GitHub, por isso o pacote fica na Release.
 
 ### No Windows (jeito mais fácil)
-1. Baixe e **descompacte** o `TCC_Corais_Defesa.zip`. Não rode de dentro do .zip
+1. Baixe o `TCC_Corais_Defesa.zip` em [Releases](../../releases/latest) e **descompacte**. Não rode de dentro do .zip
 2. Instale o [Python 3.11](https://www.python.org/downloads/), marcando a opção **"Add python.exe to PATH"**
 3. Dê dois cliques em **`instalar.bat`** e espere aparecer `TUDO OK`. Leva de 5 a 15 minutos e precisa de internet
 4. Dê dois cliques em **`iniciar_app.bat`**. O navegador abre em `http://localhost:8501`
@@ -108,7 +108,7 @@ TCC_Corais_Defesa/
 
 ## 📄 Artigo
 
-A versão final do artigo científico está na pasta `artigo/`, dentro do pacote.
+A versão final do artigo científico (PDF e Word) está na pasta `artigo/`, dentro do `TCC_Corais_Defesa.zip` da [Release](../../releases/latest).
 
 ---
 
