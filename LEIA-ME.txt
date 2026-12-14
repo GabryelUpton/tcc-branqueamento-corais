@@ -1,0 +1,28 @@
+APP DO TCC - DETECÇÃO DE BRANQUEAMENTO DE CORAIS
+Caio Henrique e Gabryel Upton - Ciência da Computação, FAM
+
+ANTES DA DEFESA (em casa, com internet)
+1. Descompacte o TCC_Corais_Defesa.zip numa pasta do notebook
+   (por exemplo, na Área de Trabalho). Não rode direto de dentro do .zip.
+2. Se o notebook não tiver Python, instale o Python 3.11
+   (https://www.python.org/downloads/) marcando "Add python.exe to PATH".
+3. Dê dois cliques em instalar.bat e espere aparecer "TUDO OK".
+4. Dê dois cliques em iniciar_app.bat e teste: escolha uma imagem de
+   exemplo e marque "Mostrar mapa de calor".
+
+NO DIA DA DEFESA
+- Dê dois cliques em iniciar_app.bat. O navegador abre sozinho em
+  http://localhost:8501 (se não abrir, digite esse endereço).
+- Não precisa de internet. Só o mapa do "local da coleta" usa internet.
+- Para demonstrar com imagens que o modelo nunca viu no treino, use
+  "Enviar arquivo" e escolha uma foto da pasta imagens_teste.
+  O nome de cada arquivo mostra o rótulo atribuído (saudável ou branqueado).
+- Deixe a janela preta aberta durante a apresentação.
+
+CONTEÚDO DA PASTA
+- app.py ............... aplicação Streamlit
+- models\ .............. modelo treinado (CNN, experimento v2)
+- results\ ............. métricas exibidas na barra lateral
+- src\ ................. imagens de exemplo do app
+- imagens_teste\ ....... 18 imagens do conjunto de teste independente
+- artigo\ .............. versão final do artigo (PDF e Word)
